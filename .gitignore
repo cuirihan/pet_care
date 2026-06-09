@@ -5,6 +5,7 @@ build
 dist
 .env*
 *.log
+*.err
 .vercel
 .DS_Store
 Thumbs.db

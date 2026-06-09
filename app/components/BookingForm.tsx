@@ -37,6 +37,10 @@ export function BookingForm() {
         </select>
       </label>
       <label>
+        期望到店时间
+        <input name="preferredTime" type="datetime-local" />
+      </label>
+      <label>
         联系电话
         <input name="phone" inputMode="tel" autoComplete="tel" placeholder="用于确认预约时间" />
       </label>
